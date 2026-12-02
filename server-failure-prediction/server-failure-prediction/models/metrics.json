@@ -1,0 +1,39 @@
+{
+  "accuracy": 98.33,
+  "train_rows": 1200,
+  "test_rows": 300,
+  "labels": [
+    "Healthy",
+    "Warning",
+    "Critical"
+  ],
+  "confusion_matrix": [
+    [
+      151,
+      1,
+      0
+    ],
+    [
+      1,
+      86,
+      0
+    ],
+    [
+      0,
+      3,
+      58
+    ]
+  ],
+  "feature_importance": {
+    "cpu_usage": 0.1418,
+    "ram_usage": 0.1239,
+    "disk_usage": 0.1596,
+    "network_usage": 0.024,
+    "response_time_ms": 0.5507
+  },
+  "per_class_f1": {
+    "Healthy": 0.993,
+    "Warning": 0.972,
+    "Critical": 0.975
+  }
+}
